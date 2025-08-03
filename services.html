@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们的服务 - siC 专业配电设计</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', 'PingFang SC', sans-serif;
+        }
+
+        /* 导航栏 */
+        nav {
+            background-color: #003087;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #66b0ff;
+        }
+
+        /* Hero 区域 */
+        .hero {
+            background-color: #f8f9fa;
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(180deg, #007bff, #f8f9fa);
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            color: #003087;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #333;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* 服务区域 */
+        .services {
+            padding: 3rem 2rem;
+            background-color: #fff;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 2rem;
+            color: #003087;
+            margin-bottom: 2rem;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .service-card {
+            background-color: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .service-card h3 {
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+        .service-card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* 服务详情区域 */
+        .service-details {
+            padding: 3rem 2rem;
+            background-color: #eef2f7;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .service-details h2 {
+            font-size: 2rem;
+            color: #003087;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .process {
+            margin-bottom: 3rem;
+        }
+        .process h3 {
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .step {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        .step-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: #003087;
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            margin: 0 auto 1rem;
+        }
+        .step h4 {
+            color: #003087;
+            margin-bottom: 0.5rem;
+        }
+
+        /* 页脚 */
+        footer {
+            background-color: #001f5b;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="services.html">服务</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>我们的服务</h1>
+        <p>siC 提供全方位的配电设计服务，满足您的各种需求</p>
+    </section>
+
+    <section class="services">
+        <h2>专业配电解决方案</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>配电系统设计</h3>
+                <p>为住宅、商业和工业项目提供定制化的配电系统设计，确保高效、安全和符合标准。</p>
+            </div>
+            <div class="service-card">
+                <h3>能源优化咨询</h3>
+                <p>通过分析和优化，降低能耗，提高电力系统效率，支持可持续发展目标。</p>
+            </div>
+            <div class="service-card">
+                <h3>项目管理与维护</h3>
+                <p>从设计到实施，提供全流程管理及后期维护，确保系统长期稳定运行。</p>
+            </div>
+            <div class="service-card">
+                <h3>智能配电系统</h3>
+                <p>集成智能监控和自动化技术，实现配电系统的实时监控和远程管理。</p>
+            </div>
+            <div class="service-card">
+                <h3>应急电源方案</h3>
+                <p>设计可靠的备用电源系统，确保关键设施在断电情况下持续运行。</p>
+            </div>
+            <div class="service-card">
+                <h3>能效评估与审计</h3>
+                <p>全面评估电力系统效率，识别改进机会，提供优化建议和实施方案。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-details">
+        <h2>服务流程</h2>
+        <div class="process">
+            <h3>我们的工作流程</h3>
+            <p>我们采用系统化的工作流程确保每个项目都能高效、高质量地完成：</p>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>需求分析</h4>
+                    <p>深入了解客户需求，确定项目目标和范围</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>方案设计</h4>
+                    <p>制定初步设计方案，进行技术可行性分析</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>详细规划</h4>
+                    <p>完成详细技术图纸和施工方案</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>实施部署</h4>
+                    <p>项目管理与现场监督，确保按计划实施</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h4>测试验收</h4>
+                    <p>系统测试、性能评估和项目验收</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">6</div>
+                    <h4>维护支持</h4>
+                    <p>提供持续维护和技术支持服务</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="process">
+            <h3>行业应用</h3>
+            <p>我们的服务广泛应用于多个行业领域：</p>
+            <ul>
+                <li>商业建筑：写字楼、购物中心、酒店</li>
+                <li>工业设施：工厂、仓库、生产车间</li>
+                <li>公共设施：医院、学校、交通枢纽</li>
+                <li>住宅项目：高端住宅区、公寓楼</li>
+                <li>数据中心：服务器机房、网络设施</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 siC. 保留所有权利。</p>
+    </footer>
+</body>
+</html>
